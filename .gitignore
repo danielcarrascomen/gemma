@@ -1,0 +1,17 @@
+# Bibliotecas de imagenes fuente (788 MB) - no van al hosting
+01_acuarelas-v1/
+02_acuarelas-v2/
+03_vector-plano/
+04_producto-empaque/
+05_recortes-sin-fondo/
+06_infografias/
+07_acuarelas-finales-v4/
+assets/acuarelas/
+
+# Internos de herramientas
+.gstack/
+**/.gstack/
+_sheet*.html
+
+# Indice interno con URLs de cuenta
+INDICE-IMAGENES.md
