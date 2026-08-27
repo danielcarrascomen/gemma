@@ -50,7 +50,7 @@
   if (!reduce && 'IntersectionObserver' in window) {
     var targets = document.querySelectorAll(
       '.sec .display, .sec .lead, .card, .prod, .cuatro__item, .paso, ' +
-      '.regla, .estudio__item, .stat, .tabla, .aviso, .registro__main, .registro__qr, .kit__list, .kit__art'
+      '.regla, .estudio__item, .stat, .tabla, .aviso, .registro__main, .registro__qr, .kit__list, .kit__art, .tip'
     );
     targets.forEach(function (el) {
       el.classList.add('reveal');

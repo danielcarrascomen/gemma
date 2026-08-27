@@ -261,9 +261,9 @@ a{color:inherit}
 .legal--registro a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 
 .hero__art{position:relative;display:flex;justify-content:center;align-items:center}
-.shot{margin:0;width:100%;max-width:500px}
+.shot{margin:0;display:flex;justify-content:center}
 .shot--hero img{
-  width:100%;height:auto;display:block;
+  width:auto;height:auto;max-height:min(540px,58vh);max-width:100%;display:block;
   filter:drop-shadow(0 30px 50px rgba(0,0,0,.35));
 }
 
@@ -800,3 +800,20 @@ a{color:inherit}
 .doc__volver a{text-decoration:none}
 .footer--doc{padding:28px 24px}
 .footer--doc .footer__bottom a{color:rgba(255,255,255,.7)}
+
+/* ───────── Tip con acuarela (como se pone) ───────── */
+
+.tip{
+  display:flex;align-items:center;gap:22px;
+  margin:40px auto 0;max-width:760px;
+  background:#fff;border:3px solid var(--vino);border-radius:var(--r-lg);
+  padding:20px 28px;
+}
+.tip img{
+  flex:0 0 96px;width:96px;height:96px;object-fit:contain;
+  border-radius:16px;background:var(--papel);
+}
+.tip p{margin:0;font-size:15.5px;line-height:1.6}
+@media (max-width:620px){
+  .tip{flex-direction:column;text-align:center;padding:22px}
+}
