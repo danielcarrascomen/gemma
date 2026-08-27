@@ -52,7 +52,13 @@
       '.sec .display, .sec .lead, .card, .prod, .cuatro__item, .paso, ' +
       '.regla, .estudio__item, .stat, .tabla, .aviso, .registro__main, .registro__qr, .kit__list, .kit__art'
     );
-    targets.forEach(function (el) { el.classList.add('reveal'); });
+    targets.forEach(function (el) {
+      el.classList.add('reveal');
+      // escalonar elementos hermanos dentro de una misma cuadricula
+      var sibs = el.parentElement ? el.parentElement.children : [];
+      var idx = Array.prototype.indexOf.call(sibs, el);
+      if (idx > 0) el.style.setProperty('--rd', Math.min(idx * 0.09, 0.45) + 's');
+    });
 
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
