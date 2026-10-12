@@ -1,0 +1,9 @@
+# Todo el texto se guarda con LF, en el repo y en la copia de trabajo.
+* text=auto eol=lf
+
+# Binarios: nunca tocar
+*.mp4 binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.pptx binary
