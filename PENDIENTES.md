@@ -228,8 +228,9 @@ cervix, «elijas», «le cabe»). **Falta una pasada humana con audio** para:
    mujeres nunca se la han hecho», «Detectado a tiempo, la supervivencia supera el 95%»,
    «recibe tu resultado» y cierra con «Detecta a tiempo». Las dos primeras cifras y el 95%
    son exactamente el 9.7. «Recibe tu resultado» promete un resultado individual en un
-   estudio de validacion. Decidir: regrabar/reeditar la voz o quitar el video de
-   `index.html` hasta tenerlo.
+   estudio de validacion. **Decidido el 12-oct: la seccion `#video` de `index.html`
+   queda oculta** (envuelta en `<template id="video-pendiente">`) hasta que se reedite la
+   voz. El mp4 y su `.vtt` siguen en el repo; para reactivarla, quitar el `<template>`.
 2. **Lubricante.** `copa-3-posiciones.mp4` dice «vas a ocupar un poco de lubricante que se
    te haya indicado». La regla del §8 es «sin lubricante». Confirmar con la Dra. cual es
    la instruccion correcta para no contaminar la muestra.
