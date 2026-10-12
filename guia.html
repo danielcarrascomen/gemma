@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu guía · GEMMA</title>
+<meta name="description" content="Guía en video para las participantes del estudio GEMMA: elige entre copa y disco, y aprende a usarlo paso a paso con la ginecóloga del protocolo.">
+<meta name="theme-color" content="#C1177A">
+<meta name="robots" content="noindex">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tu guía en video · GEMMA">
+<meta property="og:description" content="Para participantes del estudio GEMMA: regístrate, elige copa o disco y aprende a usarlo paso a paso con la ginecóloga del protocolo.">
+<meta property="og:image" content="https://danielcarrascomen.github.io/gemma/assets/img/vid-que-es.webp">
+<meta property="og:url" content="https://danielcarrascomen.github.io/gemma/guia.html">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 2 L35 20 L20 38 L5 20 Z' fill='%23C1177A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/video.css">
+</head>
+<body>
+
+<a class="skip" href="#contenido">Ir directamente al contenido</a>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="index.html" aria-label="GEMMA, inicio">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="30" height="30"><path d="M20 3 L34 20 L20 37 L6 20 Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 11 L27 20 L20 29 L13 20 Z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand__word">GEMMA</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Principal">
+      <a href="index.html#como">Cómo se usa</a>
+      <a href="index.html#evidencia">La ciencia</a>
+      <a href="index.html#faq">Preguntas</a>
+      <a class="btn btn--sm btn--magenta nav__cta" href="https://forms.gle/JVrzkpFffBSz3gms9" target="_blank" rel="noopener">Quiero participar</a>
+    </nav>
+
+    <button class="nav__burger" id="navBurger" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- ══════════ PASO 1 · REGISTRO ══════════ -->
+<section class="sec sec--crema paso-guia is-active" id="paso1">
+  <div class="wrap">
+
+    <div class="guia-barra" aria-hidden="true">
+      <span class="is-on" id="gb1"></span><span id="gb2"></span><span id="gb3"></span>
+    </div>
+    <p class="guia-paso" id="gpaso">Paso 1 de 3 · Regístrate</p>
+
+    <p class="eyebrow">Tu guía</p>
+    <h2 class="display">
+      <span class="display__l1">PRIMERO,</span>
+      <span class="display__l2 t-magenta">el registro.</span>
+    </h2>
+    <p class="lead lead--center">
+      Toma tres minutos. Al terminar te llega tu <strong>ID de participante</strong> y
+      las instrucciones para recibir el kit.
+    </p>
+
+    <div class="reg-card">
+      <div>
+        <h3>Inscríbete al estudio</h3>
+        <ul>
+          <li>Mujeres de 20 a 45 años, residentes en México.</li>
+          <li>Con ciclo menstrual activo.</li>
+          <li>Kit gratuito y participación voluntaria.</li>
+        </ul>
+        <a class="btn btn--magenta btn--lg" href="https://forms.gle/JVrzkpFffBSz3gms9" target="_blank" rel="noopener">
+          Abrir el formulario <span class="btn__ext" aria-hidden="true">↗</span>
+        </a>
+        <p class="legal" style="margin-top:14px">
+          Se abre en Google Forms, en una pestaña nueva. Tus datos se usan solo para la
+          operación del estudio, conforme a la LFPDPPP.
+          <a href="privacidad.html">Aviso de privacidad</a> ·
+          <a href="consentimiento.html">Consentimiento informado</a>
+        </p>
+      </div>
+      <aside class="reg-card__qr">
+        <img src="assets/qr/qr-registro.png" alt="Código QR que abre el formulario de inscripción" width="160" height="160" loading="lazy">
+        <p>O escanea con la cámara de tu teléfono</p>
+      </aside>
+    </div>
+
+    <p class="cierre__cta" style="text-align:center;margin-top:30px">
+      <button class="btn btn--ghost" type="button" data-ir="2">Ya me registré, continuar</button>
+    </p>
+
+  </div>
+</section>
+
+<!-- ══════════ PASO 2 · COPA O DISCO ══════════ -->
+<section class="sec sec--crema paso-guia" id="paso2">
+  <div class="wrap">
+
+    <div class="guia-barra" aria-hidden="true">
+      <span class="is-on"></span><span class="is-on"></span><span></span>
+    </div>
+    <p class="guia-paso">Paso 2 de 3 · Tu elección</p>
+
+    <p class="eyebrow">Antes de empezar</p>
+    <h2 class="display">
+      <span class="display__l1">¿COPA</span>
+      <span class="display__l2 t-magenta">o disco?</span>
+    </h2>
+    <p class="lead lead--center">
+      Los dos sirven igual para recolectar tu muestra. Lo que cambia es cómo se sienten
+      y cómo se usan. Mira los dos videos y luego elige.
+    </p>
+
+    <div class="vduo">
+
+      <article class="vopt">
+        <video controls preload="none" playsinline poster="assets/img/vid-copa-1.webp">
+          <source src="videos/copa-1-es-para-ti.mp4" type="video/mp4">
+          <track kind="captions" srclang="es" label="Español" src="subtitulos/copa-1-es-para-ti.vtt" default>
+          Tu navegador no puede reproducir este video.
+        </video>
+        <div class="vopt__body">
+          <h3 class="vopt__name">La copa</h3>
+          <p class="vopt__dur">¿La copa es para ti? · 2:03</p>
+          <p class="vopt__lbl">A favor</p>
+          <ul>
+            <li>Tres tallas, según la altura de tu cérvix</li>
+            <li>La más fácil de conseguir</li>
+          </ul>
+          <p class="vopt__lbl">En contra</p>
+          <ul class="is-con">
+            <li>Hay que dominar el doblez</li>
+            <li>Con prolapso puede bajarse</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="vopt">
+        <video controls preload="none" playsinline poster="assets/img/vid-disco-pros.webp">
+          <source src="videos/disco-pros-contras.mp4" type="video/mp4">
+          <track kind="captions" srclang="es" label="Español" src="subtitulos/disco-pros-contras.vtt" default>
+          Tu navegador no puede reproducir este video.
+        </video>
+        <div class="vopt__body">
+          <h3 class="vopt__name">El disco</h3>
+          <p class="vopt__dur">Pros y contras · 1:38</p>
+          <p class="vopt__lbl">A favor</p>
+          <ul>
+            <li>Puedes tener actividad sexual con él puesto</li>
+            <li>Más capacidad</li>
+            <li>Más sencillo de poner y de quitar</li>
+            <li>Mejor opción con prolapso diagnosticado</li>
+          </ul>
+          <p class="vopt__lbl">En contra</p>
+          <ul class="is-con">
+            <li>Solo dos tallas</li>
+            <li>Hay que encontrar el anclaje</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="aviso-rojo">
+      <strong>Para los dos</strong>
+      <p>Si te duele la penetración o el Papanicolaou, ninguno de los dos es para ti.
+        Avísale al equipo del protocolo: hay otra forma de participar.</p>
+    </div>
+
+    <h3 class="registro__h" style="text-align:center;margin-top:44px">¿Con cuál te quedas?</h3>
+    <div class="eleccion">
+      <button class="btn btn--magenta btn--lg" type="button" data-elige="copa">Me quedo con la copa</button>
+      <button class="btn btn--magenta btn--lg" type="button" data-elige="disco">Me quedo con el disco</button>
+      <button class="btn btn--ghost" type="button" data-elige="ambos">Todavía no sé, enséñame los dos</button>
+    </div>
+    <p class="fuente fuente--center" style="margin-top:18px">Lo puedes cambiar cuando quieras.</p>
+
+  </div>
+</section>
+
+<!-- ══════════ PASO 3 · TUS VIDEOS ══════════ -->
+<section class="sec sec--crema paso-guia" id="paso3">
+  <div class="wrap">
+
+    <div class="guia-barra" aria-hidden="true">
+      <span class="is-on"></span><span class="is-on"></span><span class="is-on"></span>
+    </div>
+    <p class="guia-paso" id="gpaso3">Paso 3 de 3 · Tus videos</p>
+
+    <p class="eyebrow" id="bibEyebrow">Tu guía</p>
+    <h2 class="display">
+      <span class="display__l1">PASO</span>
+      <span class="display__l2 t-magenta">a paso.</span>
+    </h2>
+    <p class="lead lead--center" id="bibSub">
+      Grabados con la ginecóloga del protocolo. Velos en orden; el primero aplica para
+      los dos dispositivos.
+    </p>
+
+    <div class="bib-prog">
+      <div class="bib-prog__bar"><i id="bibFill"></i></div>
+      <div class="bib-prog__txt" id="bibTxt">0 de 0 vistos</div>
+    </div>
+
+    <div class="bib" id="bib"></div>
+
+    <div class="bib-pie">
+      <p class="fuente">¿Tienes dudas? Escríbele al equipo del protocolo.
+        Y recuerda: <strong>nunca debería doler</strong>. Si duele, detente y avísanos.</p>
+      <p style="margin-top:14px">
+        <button class="linkish" type="button" data-ir="2">Cambiar de dispositivo</button>
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34"><path d="M20 3 L34 20 L20 37 L6 20 Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 11 L27 20 L20 29 L13 20 Z" fill="currentColor"/></svg>
+        </span>
+        <p class="footer__claim">Conócete.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Pie de página">
+        <div>
+          <h4>La guía</h4>
+          <a href="guia.html">Copa o disco</a>
+          <a href="index.html#ponerla">Cómo se pone</a>
+          <a href="index.html#como">Cómo se usa</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="privacidad.html">Aviso de privacidad</a>
+          <a href="consentimiento.html">Consentimiento informado</a>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <span>Muy pronto publicaremos nuestros canales de contacto.</span>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__legal">
+      <p>
+        <strong>Aviso importante.</strong> Estos videos son material informativo del estudio
+        de validación con el Instituto Nacional de Cancerología. <strong>Es tamizaje, no
+        diagnóstico</strong>: no sustituye el Papanicolaou, la prueba de VPH, el ultrasonido
+        ni la valoración médica.
+      </p>
+      <div class="footer__bottom">
+        <span>© 2026 GEMMA</span>
+        <span>Instituto Nacional de Cancerología</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/guia.js"></script>
+</body>
+</html>
